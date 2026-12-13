@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Тон • Аудиомаркет</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <strong><i>▮</i><i>▮</i><i>▮</i> тон</strong><span>Аудиомаркет</span
+      ><button id="bag">Корзина <b>0</b></button>
+    </header>
+    <main>
+      <aside>
+        <div class="top">
+          <div class="star">✦</div>
+          <div>
+            <h2>Консультант</h2>
+            <small id="mode">Mastra</small>
+          </div>
+          <button id="clear" title="Начать заново" aria-label="Начать заново">
+            ↻
+          </button>
+        </div>
+        <section id="chat" aria-live="polite"></section>
+        <div class="ideas">
+          <button>Наушники до 8 000 ₽</button><button>С шумоподавлением</button
+          ><button>Для вечеринки</button><button>Дольше без зарядки</button>
+        </div>
+        <form>
+          <input
+            aria-label="Запрос"
+            maxlength="300"
+            required
+            placeholder="Что ищете?"
+          /><button aria-label="Отправить">↑</button>
+        </form>
+      </aside>
+      <article>
+        <div class="row">
+          <h1>Витрина</h1>
+          <small id="count"></small
+          ><button id="compare" hidden>Сравнить</button>
+        </div>
+        <nav></nav>
+        <div id="grid"></div>
+      </article>
+    </main>
+    <dialog>
+      <button id="close" aria-label="Закрыть">×</button>
+      <div id="panel"></div>
+    </dialog>
+    <footer>
+      Демонстрационный магазин · Все товары вымышлены · Без оплаты
+    </footer>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
